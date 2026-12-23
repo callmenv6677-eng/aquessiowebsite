@@ -1,0 +1,10 @@
+node_modules/
+.vercel/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+/magnific_absolutely-no-fish-inside_4RrPSsX9Aa_1-*.jpg
+/fr2/magnific_a-rectangular-glass-aquarium-containing-exactly-three_6As2AV9iJO-*.jpg
+/fr3/magnific_image-1-starting-scene-one-golden-yellow-betta_5jtjsFQKxe-*.jpg
