@@ -31,6 +31,7 @@
     },
   ];
 
+  const FRAME_ASSET_VERSION = "webp-q92";
   const CACHE_LIMIT = 3;
   const PREFETCH_AHEAD = 2;
   const TRANSITION_PREFETCH_AHEAD = 2;
@@ -102,7 +103,7 @@
         const paddedNumber = String(frameNumber).padStart(range.sequence.digits, "0");
         return {
           sequence: range.sequence,
-          url: `${range.sequence.directory}${range.sequence.prefix}${paddedNumber}${range.sequence.extension}`,
+          url: `${range.sequence.directory}${range.sequence.prefix}${paddedNumber}${range.sequence.extension}?v=${FRAME_ASSET_VERSION}`,
           localIndex,
           sequenceRange: range,
         };

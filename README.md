@@ -8,9 +8,9 @@ Serve this folder over HTTP (for example, `python -m http.server 8000`) and open
 
 ## Animation sequences
 
-FR1, FR2, and FR3 each contain 118 zero-padded frames. The original JPEG backups are at the project root, in `./fr2/`, and in `./fr3/`; the site loads the matching `.webp` files at the same paths and numeric frame names. Frame 0001 of FR2 follows the final FR1 frame, and frame 0001 of FR3 follows the final FR2 frame as one continuous scroll timeline.
+FR1, FR2, and FR3 each contain 118 zero-padded WebP frames. FR1 is at the project root, FR2 is in `./fr2/`, and FR3 is in `./fr3/`; frame names and numeric ordering match the source sequences. Frame 0001 of FR2 follows the final FR1 frame, and frame 0001 of FR3 follows the final FR2 frame as one continuous scroll timeline.
 
-All 354 frames are encoded as WebP at quality 94 without resizing or changing the source dimensions. Original JPEG backups remain local and are ignored by Git. All sequences share one continuous scroll timeline, and frame dimensions are validated per sequence.
+All 354 frames are encoded as WebP at quality 92 without resizing or changing the source dimensions. The source animation JPEG files were removed after every converted frame was decoded and verified against its original dimensions and metadata. All sequences share one continuous scroll timeline, and frame dimensions are validated per sequence.
 
 The sentence “Where the beauty of aquatic life comes alive.” follows FR2 frame 0084 (overall frame 202 of 354): it fades in over four frame steps, stays fully visible through the next 25 frames, then fades out over the following six frames. Opacity is tied to scroll progress and reverses naturally when scrolling upward.
 
